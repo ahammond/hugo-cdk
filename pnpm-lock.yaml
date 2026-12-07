@@ -43,8 +43,8 @@ importers:
         specifier: ^2
         version: 2.1149.0
       cdk-assets:
-        specifier: ^4.3.6
-        version: 4.4.1
+        specifier: ^4.8.1
+        version: 4.8.1
       codecov:
         specifier: ^3.8.3
         version: 3.8.3(encoding@0.1.13)
@@ -1497,8 +1497,8 @@ packages:
   caniuse-lite@1.0.30001827:
     resolution: {integrity: sha512-YWEDr46gSO81M8w6uPbaIy4++IXsirx2asUqvllNiD4BPf75ibxclUjWEqp8ObCenRv+UM2n5Y8xuRPT8V8FrQ==}
 
-  cdk-assets@4.4.1:
-    resolution: {integrity: sha512-fzCHiDIYz760j+l7jlKlFZYmIxDddskoKnMAhwdhB6Hfz4V83T00sbclOaacJcn2ZzXN9ZMCi6uWRVS7lVLb6w==}
+  cdk-assets@4.8.1:
+    resolution: {integrity: sha512-r9mbA+yNl+xdWCwg9xIayW+Kk0r+xuN2KP3cF4YLMfN2MJxifrzT36wO9Q5WZE3i0i2MbIZ9pmdtQj3hKPhlSg==}
     engines: {node: '>= 18.0.0'}
     hasBin: true
 
@@ -5882,7 +5882,7 @@ snapshots:
 
   caniuse-lite@1.0.30001827: {}
 
-  cdk-assets@4.4.1: {}
+  cdk-assets@4.8.1: {}
 
   chalk@2.4.2:
     dependencies:
