@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import 'source-map-support/register';
 import { App, Stack } from 'aws-cdk-lib';
-import { HugoSiteStack } from '.';
+import { AtprotoHandleStack, HugoSiteStack } from '.';
 
 const commonProps = {
   githubOrg: process.env.GITHUB_ORG || 'ahammond',
@@ -16,8 +16,7 @@ const app = new App();
 // The GitHub OIDC provider and the GithubDeploymentRole this repo's CD
 // assumes are managed in github.com/ahammond/users-cdk (stack GithubInfra-prod).
 
-// Production Hugo site stacks
-// Deploys nested stacks: HugoCDK-prod/Blog, HugoCDK-prod/Food
+// Production stacks: one HugoSiteStack per site, plus HugoCDK-prod/AtprotoHandle (DNS only)
 const parentStack = new Stack(app, 'HugoCDK-prod', {
   env: { account, region },
   stackName: 'HugoCDK-prod',
@@ -105,6 +104,13 @@ new HugoSiteStack(parentStack, 'SleepTruth', {
   allowedBranches: ['main'],
   githubAccountId: 445764,
   githubRepoId: 1473329594,
+});
+
+// Bluesky / AT Protocol handle @agh1973.com
+new AtprotoHandleStack(parentStack, 'AtprotoHandle', {
+  env: { account, region },
+  handleDomain: 'agh1973.com',
+  did: 'did:plc:bg22jzomb5hil632mbtqmlak',
 });
 
 app.synth();
