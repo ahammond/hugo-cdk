@@ -13,19 +13,20 @@ function generateRedirectResponse(value: string) {
   };
 }
 
-export const handler = (event: any, _context: any, callback: any): void => {
+// Must stay async: the nodejs24.x Lambda runtime rejects callback-style handlers.
+export const handler = async (event: any): Promise<any> => {
   const request = event.Records[0].cf.request;
 
   let prefixPath;
 
   if (request.uri.match(/\/$/)) {
     request.uri += 'index.html';
-    callback(null, request);
+    return request;
   } else if ((prefixPath = request.uri.match('(.+)/index.html'))) {
-    callback(null, generateRedirectResponse(prefixPath[1] + '/'));
+    return generateRedirectResponse(prefixPath[1] + '/');
   } else if (request.uri.match('/[^/.]+$')) {
-    callback(null, generateRedirectResponse(request.uri + '/'));
+    return generateRedirectResponse(request.uri + '/');
   } else {
-    callback(null, request);
+    return request;
   }
 };
