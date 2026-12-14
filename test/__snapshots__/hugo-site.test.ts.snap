@@ -429,7 +429,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches default configuration 1`]
               {
                 "EventType": "origin-request",
                 "LambdaFunctionARN": {
-                  "Ref": "blogSitecloudfrontredirectCurrentVersion30857C2B2413a7e109933c8bd2064c736e5070b1",
+                  "Ref": "blogSitecloudfrontredirectCurrentVersion30857C2Bd2ff58d0db94122d98890e78ab0d956e",
                 },
               },
             ],
@@ -631,7 +631,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches default configuration 1`]
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-123456789012-us-east-1",
-          "S3Key": "a0c2b77b3fb6bef295a42493077523b1f7c64946b1864fead8eb3a09ee366f56.zip",
+          "S3Key": "ec612b3e0aa410d2b9d75ca7d9dfcab6270c0bb8cfe59d20b16037325e48e112.zip",
         },
         "Handler": "index.handler",
         "Role": {
@@ -644,7 +644,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches default configuration 1`]
       },
       "Type": "AWS::Lambda::Function",
     },
-    "blogSitecloudfrontredirectCurrentVersion30857C2B2413a7e109933c8bd2064c736e5070b1": {
+    "blogSitecloudfrontredirectCurrentVersion30857C2Bd2ff58d0db94122d98890e78ab0d956e": {
       "Metadata": {
         "aws:cdk:do-not-refactor": true,
       },
@@ -1116,7 +1116,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches with custom githubRepo an
               {
                 "EventType": "origin-request",
                 "LambdaFunctionARN": {
-                  "Ref": "blogSitecloudfrontredirectCurrentVersion30857C2B2413a7e109933c8bd2064c736e5070b1",
+                  "Ref": "blogSitecloudfrontredirectCurrentVersion30857C2Bd2ff58d0db94122d98890e78ab0d956e",
                 },
               },
             ],
@@ -1318,7 +1318,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches with custom githubRepo an
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-123456789012-us-east-1",
-          "S3Key": "a0c2b77b3fb6bef295a42493077523b1f7c64946b1864fead8eb3a09ee366f56.zip",
+          "S3Key": "ec612b3e0aa410d2b9d75ca7d9dfcab6270c0bb8cfe59d20b16037325e48e112.zip",
         },
         "Handler": "index.handler",
         "Role": {
@@ -1331,7 +1331,7 @@ exports[`HugoSiteStack Snapshot Tests snapshot matches with custom githubRepo an
       },
       "Type": "AWS::Lambda::Function",
     },
-    "blogSitecloudfrontredirectCurrentVersion30857C2B2413a7e109933c8bd2064c736e5070b1": {
+    "blogSitecloudfrontredirectCurrentVersion30857C2Bd2ff58d0db94122d98890e78ab0d956e": {
       "Metadata": {
         "aws:cdk:do-not-refactor": true,
       },
